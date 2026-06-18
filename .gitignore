@@ -1,0 +1,19 @@
+# Ren'Py generated files
+*.rpyc
+*.rpymc
+game/cache/
+game/saves/
+log.txt
+trace.txt
+errors.txt
+
+# Local/editor noise
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Packaged archives outside the deployable static directory
+*-dists/
+*.zip
+!web/game.zip
